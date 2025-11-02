@@ -1,0 +1,187 @@
+body {
+    font-family: sans-serif;
+    background-color: #FFF2E0;
+}
+
+header img{
+    height: 70px;
+}
+
+.header1{
+    display: flex;
+}
+
+header nav{
+    margin: 20px;
+    justify-content: space-around;
+}
+
+header nav a{
+    margin: 20px;
+    font-size: 20px;
+    color: #090040;
+    border: 3px solid #090040;
+    border-radius: 10px;
+    text-decoration: none;
+    padding: 10px;
+    background-color: #C0C9EE;
+}
+
+header nav a:hover{
+    font-size: 30px;
+    transition: 1s;
+    
+}
+
+.pro_nas h1{
+    box-shadow: 5px 5px 5px 5px #090040;
+    padding: 5px;
+}
+
+.pro_nas{
+    color: #090040;
+    background-color: #C0C9EE;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid #090040;
+    margin: 10px;
+}
+.pro_nas div{
+    display: flex;    
+}
+.pro_nas img{
+    border-radius: 15px;
+    margin: 15px;
+}
+
+.tehnika{
+    display: flex;
+    color: #090040;
+    background-color: #C0C9EE;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid #090040;
+    margin: 10px;
+    text-align: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tehnika1 h1{
+    box-shadow: 5px 5px 5px 5px #090040;
+    padding: 5px;
+    display: block;
+}
+
+.tehnika div{
+    width: 300px;
+    border-radius: 10px;
+    border: 3px solid #471396;
+    padding: 15px;
+    justify-content: center;
+    background-color: #CBDCEB;
+    margin: 20px;
+
+}
+
+.tehnika h2{
+    text-align: center;
+    margin: 5px;
+}
+
+.tehnika a{
+    display: block;
+    margin: 10px;
+    border-radius: 10px;
+    border: 3px solid #471396;
+    padding: 10px;
+    background-color: #FFF2E0;
+}
+
+.tehnika img{
+    border-radius: 15px;
+    margin: 5px;
+    height: 200px;
+}
+
+main h1, h3{
+    text-align: center;
+}
+
+main p{
+    text-align: center;
+}
+
+main img{
+    width: 300px;
+}
+
+main{
+    padding: 20px;
+}
+
+h4{
+    text-align: center;
+}
+
+h5{
+    text-align: center;
+}
+
+h6{
+    text-align: center;
+}
+
+.vidguky{
+    color: #090040;
+    background-color: #C0C9EE;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid #090040;
+    margin: 10px;
+}
+
+.vidguky div{
+    display: flex;
+    border: 3px solid #471396;
+    background-color: #FFF2E0;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.vidguky img{
+    height: 100px;    
+    width: 100px;
+}
+
+.vidguky h1{
+    box-shadow: 5px 5px 5px 5px #090040;
+    padding: 5px;
+}
+
+.contacty h1{
+    box-shadow: 5px 5px 5px 5px #090040;
+    padding: 5px;
+}
+
+.contacty{
+    color: #090040;
+    background-color: #C0C9EE;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid #090040;
+    margin: 10px;
+}
+
+    p{
+    color: #090040;
+    background-color: #C0C9EE;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid #090040;
+    margin: 10px;
+}
+
+
